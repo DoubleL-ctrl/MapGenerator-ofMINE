@@ -1,0 +1,70 @@
+{
+    "presets": [
+        {
+            "name": "Square 1:1",
+            "aspect": "1:1",
+            "width_ratio": 1,
+            "height_ratio": 1
+        },
+        {
+            "name": "Landscape 3:2",
+            "aspect": "3:2",
+            "width_ratio": 3,
+            "height_ratio": 2
+        },
+        {
+            "name": "Classic 4:3",
+            "aspect": "4:3",
+            "width_ratio": 4,
+            "height_ratio": 3
+        },
+        {
+            "name": "Widescreen 16:9",
+            "aspect": "16:9",
+            "width_ratio": 16,
+            "height_ratio": 9
+        },
+        {
+            "name": "Ultrawide 21:9",
+            "aspect": "21:9",
+            "width_ratio": 21,
+            "height_ratio": 9
+        },
+        {
+            "name": "A4 Portrait",
+            "aspect": "A4_P",
+            "width_ratio": 210,
+            "height_ratio": 297
+        },
+        {
+            "name": "A4 Landscape",
+            "aspect": "A4_L",
+            "width_ratio": 297,
+            "height_ratio": 210
+        },
+        {
+            "name": "A3 Portrait",
+            "aspect": "A3_P",
+            "width_ratio": 297,
+            "height_ratio": 420
+        },
+        {
+            "name": "A3 Landscape",
+            "aspect": "A3_L",
+            "width_ratio": 420,
+            "height_ratio": 297
+        },
+        {
+            "name": "Letter Portrait",
+            "aspect": "Letter_P",
+            "width_ratio": 8.5,
+            "height_ratio": 11
+        },
+        {
+            "name": "Letter Landscape",
+            "aspect": "Letter_L",
+            "width_ratio": 11,
+            "height_ratio": 8.5
+        }
+    ]
+}

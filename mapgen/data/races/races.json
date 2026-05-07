@@ -1,0 +1,224 @@
+{
+    "races": [
+        {
+            "name": "Altmer",
+            "origin": "TES",
+            "description": "High Elves of the Summerset Isles",
+            "traits": ["tall", "golden-skinned", "long-lived", "magically gifted"],
+            "naming": {
+                "style": "celtic",
+                "common_prefixes": ["A", "Ae", "Ai", "Alt", "Ar", "Au", "Cal", "Car", "Cer", "Co", "Cu", "Dor", "Ear", "El", "Fa", "Gol", "Il", "Jag", "Kel", "Lil", "Lor", "Mal", "Mor", "Nil", "Nor", "Oah", "Pal", "Quar", "Ran", "Sar", "Tal", "Thor", "Ul", "Val", "Vor", "Xar", "Yagr", "Zin"],
+                "common_suffixes": ["a", "ae", "ah", "al", "an", "ar", "as", "at", "el", "en", "er", "eth", "ia", "il", "in", "ir", "is", "ith", "la", "li", "ll", "lo", "lon", "lor", "ma", "me", "mi", "mo", "na", "ne", "ni", "no", "ra", "re", "ri", "ro", "sa", "se", "si", "so", "tha", "the", "thi", "tho", "to", "tu", "ua", "ue", "ul", "um", "ur", "us", "ya", "yel"]
+            }
+        },
+        {
+            "name": "Argonian",
+            "origin": "TES",
+            "description": "Reptilian natives of Black Marsh",
+            "traits": ["reptilian", "cold-blooded", "swamp-adapted", "regenerative"],
+            "naming": {
+                "style": "reptilian",
+                "common_prefixes": ["A", "B", "D", "H", "J", "K", "L", "M", "N", "S", "Sk", "T", "Th", "Ts"],
+                "common_suffixes": ["a", "ai", "ei", "i", "ii", "o", "oo", "u", "uu", "ax", "ix", "ox", "ux"]
+            }
+        },
+        {
+            "name": "Bosmer",
+            "origin": "TES",
+            "description": "Wood Elves of Valenwood",
+            "traits": ["short", "green-skinned", "shape-shifters", "forest-dwelling"],
+            "naming": {
+                "style": "celtic",
+                "common_prefixes": ["A", "An", "Ar", "B", "C", "D", "E", "F", "G", "H", "L", "M", "N", "O", "P", "R", "S", "T", "V", "W"],
+                "common_suffixes": ["a", "ah", "al", "an", "ar", "as", "e", "el", "en", "er", "es", "eth", "i", "ia", "il", "in", "ir", "is", "ith", "o", "ol", "on", "or", "os", "oth", "u", "ul", "un", "ur", "us", "uth", "y", "yn"]
+            }
+        },
+        {
+            "name": "Breton",
+            "origin": "TES",
+            "description": "Humans of High Rock with elven ancestry",
+            "traits": ["medium", "pale", "magically resistant", "noble"],
+            "naming": {
+                "style": "french",
+                "common_prefixes": ["A", "Al", "An", "Ar", "B", "Ber", "C", "D", "E", "En", "F", "G", "H", "J", "L", "M", "N", "O", "P", "R", "Ren", "S", "T", "V"],
+                "common_suffixes": ["a", "ard", "art", "e", "eau", "el", "en", "er", "es", "et", "ette", "i", "ia", "ian", "ien", "ier", "in", "ine", "is", "it", "o", "on", "os", "ot", "u", "ude", "ui", "us", "ux"]
+            }
+        },
+        {
+            "name": "Dunmer",
+            "origin": "TES",
+            "description": "Dark Elves of Morrowind",
+            "traits": ["tall", "gray-skinned", "red eyes", "magically gifted"],
+            "naming": {
+                "style": "nordic",
+                "common_prefixes": ["A", "Ad", "Ah", "Al", "An", "Ar", "Az", "B", "D", "Dag", "Dre", "Dru", "F", "G", "H", "K", "L", "M", "N", "Nel", "Nor", "S", "T", "Tel", "V", "Vel", "Y", "Z"],
+                "common_suffixes": ["a", "ah", "al", "an", "ar", "as", "e", "eh", "el", "en", "er", "es", "eth", "i", "ia", "il", "in", "ir", "is", "ith", "o", "oh", "ol", "on", "or", "os", "oth", "u", "uh", "ul", "un", "ur", "us", "uth", "y"]
+            }
+        },
+        {
+            "name": "Imperial",
+            "origin": "TES",
+            "description": "Citizens of the Imperial Empire",
+            "traits": ["medium", "tan", "diverse", "diplomatic"],
+            "naming": {
+                "style": "roman",
+                "common_prefixes": ["A", "Ac", "Ag", "Ca", "Ce", "Ci", "Co", "Cu", "D", "De", "Fa", "Fe", "Fi", "Fo", "Ga", "Ge", "Gi", "Go", "J", "Ka", "Ke", "Ko", "L", "La", "Le", "Li", "Lo", "Lu", "Ma", "Me", "Mi", "Mo", "Mu", "N", "Na", "Ne", "Ni", "No", "Nu", "P", "Pa", "Pe", "Pi", "Po", "Pu", "R", "Ra", "Re", "Ri", "Ro", "Ru", "S", "Sa", "Se", "Si", "So", "Su", "T", "Ta", "Te", "Ti", "To", "Tu", "V", "Va", "Ve", "Vi", "Vo", "Vu"],
+                "common_suffixes": ["a", "ae", "ai", "al", "an", "ar", "as", "ata", "e", "ea", "ei", "el", "en", "er", "es", "ia", "il", "im", "in", "io", "ir", "is", "ita", "ius", "o", "oa", "oe", "ol", "on", "or", "os", "otus", "u", "ua", "ui", "ul", "un", "ur", "us", "us"]
+            }
+        },
+        {
+            "name": "Khajiit",
+            "origin": "TES",
+            "description": "Feline people of Elsweyr",
+            "traits": ["feline", "varied forms", "night vision", "agile"],
+            "naming": {
+                "style": "exotic",
+                "common_prefixes": ["A", "Ah", "Ba", "D", "Da", "J", "Ja", "Ji", "Ka", "Ke", "Ki", "Ko", "Kri", "La", "Li", "Ll", "Ma", "Mi", "Mra", "Na", "Ni", "Nu", "Pa", "Ra", "Ri", "Sa", "Si", "Ta", "Ti", "Za", "Zo"],
+                "common_suffixes": ["a", "ah", "ar", "i", "ia", "ii", "ir", "ri", "sa", "si", "ssh", "thi", "za", "zi"]
+            }
+        },
+        {
+            "name": "Nord",
+            "origin": "TES",
+            "description": "Humans of Skyrim",
+            "traits": ["tall", "fair-skinned", "blonde", "warrior"],
+            "naming": {
+                "style": "norse",
+                "common_prefixes": ["A", "Ag", "Au", "B", "Bjor", "C", "D", "E", "F", "G", "H", "Ha", "He", "Hj", "Ho", "I", "J", "K", "Kj", "O", "Ol", "R", "S", "Sk", "Sn", "St", "T", "Th", "Tor", "U", "V", "W"],
+                "common_suffixes": ["a", "ar", "arr", "e", "el", "en", "er", "g", "gar", "grim", "i", "id", "il", "in", "ir", "j", "l", "la", "le", "li", "ll", "lm", "ls", "m", "mar", "n", "nar", "nd", "nir", "nn", "nr", "r", "ri", "rik", "rm", "rn", "rr", "s", "sa", "se", "sig", "sil", "sk", "sl", "sr", "ss", "st", "ste", "str", "sv", "t", "th", "ti", "tin", "try", "ulf", "und", "val", "var", "vind", "vir", "wolf"]
+            }
+        },
+        {
+            "name": "Orsimer",
+            "origin": "TES",
+            "description": "Orcs of Orsinium",
+            "traits": ["large", "green-gray", "strong", "honorable"],
+            "naming": {
+                "style": "harsh",
+                "common_prefixes": ["A", "B", "D", "F", "G", "Gr", "K", "M", "N", "R", "Sh", "T", "Tr", "U", "V", "Z"],
+                "common_suffixes": ["ag", "ar", "bek", "dush", "gar", "grom", "gur", "k", "ka", "kha", "m", "mak", "nak", "og", "ok", "or", "sh", "tak", "tok", "uk", "um", "ur", "ush", "zug"]
+            }
+        },
+        {
+            "name": "Redguard",
+            "origin": "TES",
+            "description": "Humans of Hammerfell",
+            "traits": ["tall", "dark-skinned", "warrior", "desert-adapted"],
+            "naming": {
+                "style": "arabic",
+                "common_prefixes": ["A", "Ab", "Ad", "Al", "Ama", "As", "Az", "B", "Ba", "D", "Da", "Ha", "J", "Ja", "K", "Ka", "L", "La", "M", "Ma", "N", "Na", "Q", "Ra", "S", "Sa", "T", "Ta", "U", "Ya", "Za", "Zan"],
+                "common_suffixes": ["a", "ad", "ah", "ak", "al", "am", "an", "ar", "as", "at", "i", "ib", "id", "ik", "il", "im", "in", "ir", "is", "it", "iy", "u", "ud", "uf", "ul", "um", "un", "ur", "us", "ut"]
+            }
+        },
+        {
+            "name": "Dragonborn",
+            "origin": "D&D",
+            "description": "Humanoid dragons with draconic heritage",
+            "traits": ["dragon-like", "scaled", "breath weapon", "draconic ancestry"],
+            "naming": {
+                "style": "draconic",
+                "common_prefixes": ["A", "B", "D", "Dr", "F", "G", "H", "K", "Kh", "M", "N", "P", "R", "Sh", "T", "Th", "Ts", "V", "Z"],
+                "common_suffixes": ["a", "ak", "al", "an", "ar", "ax", "az", "en", "ik", "in", "ir", "is", "ix", "on", "or", "os", "oth", "ox", "u", "uk", "ul", "un", "us", "uth", "yx"]
+            }
+        },
+        {
+            "name": "Drow",
+            "origin": "D&D",
+            "description": "Dark Elves of the Underdark",
+            "traits": ["dark-skinned", "white hair", "light-sensitive", "Underdark-dwelling"],
+            "naming": {
+                "style": "drow",
+                "common_prefixes": ["A", "D", "Di", "Do", "Driz", "G", "I", "J", "K", "L", "M", "N", "Qu", "R", "S", "Si", "T", "V", "X", "Y", "Z"],
+                "common_suffixes": ["a", "ae", "ai", "al", "an", "ar", "at", "ax", "e", "ee", "ei", "el", "en", "er", "et", "i", "ia", "ic", "il", "im", "in", "ir", "is", "it", "ix", "o", "oe", "oi", "ol", "on", "or", "os", "oth", "ou", "ox", "u", "ue", "ui", "ul", "um", "un", "ur", "us", "ux", "y", "yx"]
+            }
+        },
+        {
+            "name": "Dwarf",
+            "origin": "D&D",
+            "description": "Short, sturdy craftsmen of the mountains",
+            "traits": ["short", "stocky", "long-lived", "craftsmen"],
+            "naming": {
+                "style": "norse",
+                "common_prefixes": ["B", "Br", "D", "Da", "De", "Dor", "Dr", "Dra", "Du", "Dw", "Dwa", "G", "Gr", "K", "Ka", "Ko", "Kr", "M", "Mo", "O", "Or", "Th", "Thor", "Tu", "Ty"],
+                "common_suffixes": ["a", "ag", "ak", "an", "ar", "at", "az", "bur", "dal", "din", "don", "dur", "gar", "grim", "in", "ir", "it", "kar", "kin", "mir", "or", "rak", "rik", "rin", "rir", "rok", "run", "th", "thor", "ur", "us", "vik"]
+            }
+        },
+        {
+            "name": "Elf",
+            "origin": "D&D",
+            "description": "Graceful, long-lived forest dwellers",
+            "traits": ["tall", "slender", "long-lived", "magically attuned"],
+            "naming": {
+                "style": "celtic",
+                "common_prefixes": ["A", "Ae", "Ai", "Al", "An", "Ar", "C", "Ca", "Ce", "E", "Ea", "El", "En", "Er", "F", "Fa", "G", "Ga", "I", "Ia", "Il", "In", "Ir", "La", "Le", "M", "Ma", "Mi", "N", "Na", "O", "Ro", "S", "Sa", "Se", "Si", "T", "Ta", "Te", "Th", "Ti", "Tr", "U", "V", "Va", "Vi"],
+                "common_suffixes": ["a", "ae", "ah", "al", "an", "ar", "as", "e", "ea", "el", "en", "er", "es", "eth", "fal", "far", "i", "ia", "iel", "il", "in", "ir", "is", "ith", "la", "lai", "le", "li", "lia", "ll", "lor", "lyl", "na", "ne", "ni", "o", "oe", "ol", "on", "or", "orn", "os", "oth", "ra", "rae", "ral", "rian", "riel", "rin", "ris", "rn", "ron", "ros", "ryl", "s", "sa", "se", "sel", "sil", "ss", "tan", "th", "the", "thi", "thil", "thir", "ti", "til", "tin", "tir", "try", "u", "ue", "ui", "ul", "un", "ur", "us", "uth", "wae", "wen", "win", "wyn"]
+            }
+        },
+        {
+            "name": "Gnome",
+            "origin": "D&D",
+            "description": "Small, curious inventors",
+            "traits": ["tiny", "inventive", "magical", "friendly"],
+            "naming": {
+                "style": "whimsical",
+                "common_prefixes": ["A", "Al", "B", "Bo", "Br", "C", "Cl", "D", "F", "Fi", "G", "Ga", "Ge", "Gi", "Gl", "Gn", "Gr", "H", "Ha", "Ho", "I", "J", "Je", "K", "Ke", "Kn", "L", "Le", "Lo", "M", "Ma", "Me", "Mi", "Mo", "N", "Na", "Ne", "Ni", "No", "P", "Pe", "Pi", "Po", "Q", "Qu", "R", "Ra", "Re", "Ro", "S", "Sa", "Se", "Si", "So", "T", "Ta", "Te", "Ti", "To", "V", "W", "Wi", "Wo", "Z", "Za", "Ze", "Zi", "Zo"],
+                "common_suffixes": ["a", "ack", "ag", "ak", "al", "an", "ap", "ar", "as", "at", "ax", "e", "el", "en", "er", "et", "i", "ia", "ial", "ian", "ic", "ick", "ie", "ik", "il", "im", "in", "ine", "ing", "ink", "ip", "ir", "is", "it", "ius", "ix", "o", "ob", "ock", "oe", "og", "ok", "ol", "om", "on", "op", "or", "os", "ot", "ox", "u", "ub", "uck", "ug", "uk", "ul", "um", "un", "up", "ur", "us", "ut", "ux", "y"]
+            }
+        },
+        {
+            "name": "Half-Elf",
+            "origin": "D&D",
+            "description": "Mixed heritage of humans and elves",
+            "traits": ["medium", "versatile", "charismatic", "adaptable"],
+            "naming": {
+                "style": "mixed",
+                "common_prefixes": ["A", "Al", "Ar", "C", "Ca", "E", "El", "G", "Ga", "I", "Il", "J", "K", "Ka", "L", "La", "M", "Ma", "N", "Na", "P", "Pa", "R", "Ra", "S", "Sa", "T", "Ta", "Th", "V", "Va"],
+                "common_suffixes": ["a", "ael", "al", "an", "ar", "e", "ean", "el", "en", "er", "es", "eth", "i", "ia", "ial", "ian", "iel", "il", "in", "ir", "is", "ith", "la", "le", "len", "li", "ll", "lon", "lor", "ly", "n", "na", "ne", "ni", "o", "on", "or", "os", "ra", "re", "rel", "ri", "riel", "rin", "ris", "rn", "ron", "ros", "ryl", "s", "se", "sil", "ss", "tan", "the", "thi", "thil", "ti", "til", "tin", "tir", "try", "u", "ue", "ui", "ul", "un", "ur", "us", "uth", "y"]
+            }
+        },
+        {
+            "name": "Half-Orc",
+            "origin": "D&D",
+            "description": "Strong warriors with orc and human heritage",
+            "traits": ["large", "scarred", "strong", "intimidating"],
+            "naming": {
+                "style": "harsh",
+                "common_prefixes": ["A", "B", "D", "F", "G", "Gr", "K", "M", "N", "R", "Sh", "T", "Tr", "U", "V", "Z"],
+                "common_suffixes": ["ag", "ar", "bek", "dush", "gar", "grom", "gur", "k", "ka", "kha", "m", "mak", "nak", "og", "ok", "or", "sh", "tak", "tok", "uk", "um", "ur", "ush", "zug"]
+            }
+        },
+        {
+            "name": "Halfling",
+            "origin": "D&D",
+            "description": "Small, agile folk known for luck and thrift",
+            "traits": ["tiny", "lucky", "agile", "hospitable"],
+            "naming": {
+                "style": "english",
+                "common_prefixes": ["A", "Al", "B", "Br", "C", "Ce", "E", "El", "F", "Fa", "G", "Ga", "H", "Ha", "I", "J", "L", "La", "M", "Ma", "O", "P", "Pe", "R", "Ro", "S", "Sa", "T", "Ta", "Th", "W", "Wa"],
+                "common_suffixes": ["a", "ah", "al", "am", "an", "ard", "as", "at", "e", "ea", "eb", "ed", "eg", "ek", "el", "en", "er", "es", "et", "i", "ia", "ib", "ic", "id", "ig", "ik", "il", "im", "in", "io", "ip", "ir", "is", "it", "o", "oa", "ob", "od", "og", "ok", "ol", "om", "on", "op", "or", "os", "ot", "ox", "u", "ub", "uck", "ud", "ug", "uk", "ul", "um", "un", "up", "ur", "us", "ut"]
+            }
+        },
+        {
+            "name": "Human",
+            "origin": "D&D",
+            "description": "Versatile and ambitious peoples",
+            "traits": ["medium", "diverse", "ambitious", "adaptable"],
+            "naming": {
+                "style": "diverse",
+                "common_prefixes": ["A", "Al", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "R", "S", "T", "V", "W", "Z"],
+                "common_suffixes": ["a", "ah", "al", "an", "ar", "as", "e", "ea", "el", "en", "er", "es", "eth", "i", "ia", "ian", "iel", "il", "in", "ir", "is", "ith", "la", "le", "li", "lon", "lor", "ly", "n", "na", "ne", "ni", "o", "on", "or", "os", "ra", "re", "ri", "rin", "ris", "rn", "ron", "ros", "ryl", "s", "se", "sil", "ss", "tan", "the", "thi", "thil", "ti", "til", "tin", "tir", "try", "u", "ue", "ui", "ul", "un", "ur", "us", "uth", "y"]
+            }
+        },
+        {
+            "name": "Tiefling",
+            "origin": "D&D",
+            "description": "Humans with infernal bloodline",
+            "traits": ["medium", "demon-touched", "outcast", "intelligent"],
+            "naming": {
+                "style": "infernal",
+                "common_prefixes": ["A", "B", "C", "Cr", "D", "De", "K", "Ke", "M", "Me", "N", "P", "R", "S", "Sc", "T", "Th", "V", "Z"],
+                "common_suffixes": ["a", "ai", "al", "ar", "as", "e", "ea", "el", "en", "er", "es", "eth", "i", "ia", "ial", "ian", "iel", "il", "in", "ir", "is", "ith", "ius", "o", "oa", "on", "or", "os", "oth", "u", "ua", "ui", "ul", "un", "ur", "us", "uth"]
+            }
+        }
+    ]
+}

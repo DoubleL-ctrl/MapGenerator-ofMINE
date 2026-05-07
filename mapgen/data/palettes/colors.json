@@ -1,0 +1,100 @@
+{
+    "palettes": [
+        {
+            "name": "fantasy",
+            "description": "Fantasy style with vibrant colors",
+            "biomes": {
+                "ocean": "#1e5f8a",
+                "plains": "#78b450",
+                "forest": "#328a2e",
+                "taiga": "#506450",
+                "desert": "#dcc886",
+                "tundra": "#c8d2dc",
+                "hills": "#649646",
+                "mountains": "#8c8c8c",
+                "jungle": "#286428",
+                "swamp": "#50643c",
+                "rainforest": "#1e5a28",
+                "steppe": "#a09664"
+            },
+            "ui": {
+                "background": "#282c34",
+                "foreground": "#dcdcdc",
+                "accent": "#e94560",
+                "panel": "#21252b"
+            }
+        },
+        {
+            "name": "parchment",
+            "description": "Medieval parchment style",
+            "biomes": {
+                "ocean": "#6b8e9f",
+                "plains": "#b8a860",
+                "forest": "#5a7a4a",
+                "taiga": "#7a8a7a",
+                "desert": "#d4c480",
+                "tundra": "#c0b8a8",
+                "hills": "#a09060",
+                "mountins": "#a0a0a0",
+                "jungle": "#4a6a3a",
+                "swamp": "#8a9870",
+                "rainforest": "#3a5a2a",
+                "steppe": "#b0a078"
+            },
+            "ui": {
+                "background": "#f4e4bc",
+                "foreground": "#4a3a2a",
+                "accent": "#8b4513",
+                "panel": "#e8d8b0"
+            }
+        },
+        {
+            "name": "modern",
+            "description": "Modern political map style",
+            "biomes": {
+                "ocean": "#4a90d9",
+                "plains": "#90c970",
+                "forest": "#40a040",
+                "taiga": "#608060",
+                "desert": "#e8d090",
+                "tundra": "#d0d8e0",
+                "hills": "#70b050",
+                "mountains": "#808080",
+                "jungle": "#30a030",
+                "swamp": "#608050",
+                "rainforest": "#20a020",
+                "steppe": "#c0b070"
+            },
+            "ui": {
+                "background": "#f0f4f8",
+                "foreground": "#2c3e50",
+                "accent": "#3498db",
+                "panel": "#ffffff"
+            }
+        },
+        {
+            "name": "dark",
+            "description": "Dark mode style",
+            "biomes": {
+                "ocean": "#0a2540",
+                "plains": "#1a3020",
+                "forest": "#0a2010",
+                "taiga": "#1a2a1a",
+                "desert": "#403020",
+                "tundra": "#2a3040",
+                "hills": "#1a2518",
+                "mountains": "#303030",
+                "jungle": "#0a1808",
+                "swamp": "#1a2510",
+                "rainforest": "#081008",
+                "steppe": "#302818"
+            },
+            "ui": {
+                "background": "#121212",
+                "foreground": "#e0e0e0",
+                "accent": "#bb86fc",
+                "panel": "#1e1e1e"
+            }
+        }
+    ]
+}
